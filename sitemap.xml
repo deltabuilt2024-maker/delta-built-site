@@ -155,6 +155,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://delta-built.com/en/faq"/>
   </url>
   <url>
+    <loc>https://delta-built.com/fast-track</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://delta-built.com/fast-track"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://delta-built.com/en/fast-track"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://delta-built.com/en/fast-track"/>
+  </url>
+  <url>
+    <loc>https://delta-built.com/en/fast-track</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://delta-built.com/fast-track"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://delta-built.com/en/fast-track"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://delta-built.com/en/fast-track"/>
+  </url>
+  <url>
     <loc>https://delta-built.com/privacy</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://delta-built.com/privacy"/>

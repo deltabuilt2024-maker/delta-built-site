@@ -5,3 +5,5 @@ Disallow: /api/
 Disallow: /uploads/
 
 Sitemap: https://delta-built.com/sitemap.xml
+
+# auto-deploy check 20261130125035

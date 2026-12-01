@@ -6,7 +6,7 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 11:04:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:46:42 GMT</lastBuildDate>
     <item>
       <title>الشعاب المرجانية في البحر الأحمر: كيف تعيش، ولماذا تبيض، وكيف تحميها المشاريع الساحلية</title>
       <link>https://delta-built.com/knowledge/red-sea-coral-reefs</link>
@@ -16,6 +16,16 @@
       <description>دليل علمي عن الشعاب المرجانية في البحر الأحمر: بيولوجيا المرجان والابيضاض، وما تشترطه اللوائح السعودية، وكيف تمسح الشعاب وتحمى في المشاريع الساحلية.</description>
       <enclosure url="https://delta-built.com/media/og/red-sea-reef-mcminds-1600.jpg" type="image/jpeg" length="150901" />
       <media:content url="https://delta-built.com/media/og/red-sea-reef-mcminds-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>تقييم الأثر البيئي والمسح البحري لمشروع جزيرة كسكوس الشمالية والجنوبية</title>
+      <link>https://delta-built.com/projects/kaskus-island-eia-marine-survey</link>
+      <guid isPermaLink="true">https://delta-built.com/projects/kaskus-island-eia-marine-survey</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>الخدمات البحرية</category>
+      <description>أعدت دلتا بلت دراسة تقييم الأثر البيئي وأجرت المسح البحري للمشروع لصالح شركة البحر الأحمر للخدمات البحرية المحدودة، وفق نطاق العمل ومتطلبات المشروع وفي مدة قياسية.</description>
+      <enclosure url="https://delta-built.com/media/og/red-sea-table-coral-1600.jpg" type="image/jpeg" length="159332" />
+      <media:content url="https://delta-built.com/media/og/red-sea-table-coral-1600.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>دراسة تقييم الأثر البيئي في السعودية: المراحل والمدد والمحتوى المطلوب</title>

@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 08:02:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:25:47 GMT</lastBuildDate>
+    <item>
+      <title>فحص التربة البيئي: الفرق عن الفحص الجيوتقني ومتى تحتاجه</title>
+      <link>https://delta-built.com/knowledge/environmental-soil-testing</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/environmental-soil-testing</guid>
+      <pubDate>Sun, 06 Dec 2026 04:30:00 GMT</pubDate>
+      <category>القياسات والرصد البيئي</category>
+      <description>ما الذي يقيسه فحص التربة البيئي، وكيف يختلف عن الفحص الجيوتقني، ومتى تحتاجه: معايير حماية التربة السعودية حسب قوام التربة واستخدام الأرض، وخطوات الفحص، وما بعد النتائج.</description>
+      <enclosure url="https://delta-built.com/media/og/tuwaiq-escarpment-marcel-1600.jpg" type="image/jpeg" length="166817" />
+      <media:content url="https://delta-built.com/media/og/tuwaiq-escarpment-marcel-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>الشعاب المرجانية في البحر الأحمر: كيف تعيش، ولماذا تبيض، وكيف تحميها المشاريع الساحلية</title>
       <link>https://delta-built.com/knowledge/red-sea-coral-reefs</link>

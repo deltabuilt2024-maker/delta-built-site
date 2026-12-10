@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 09:30:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:22:52 GMT</lastBuildDate>
+    <item>
+      <title>أشجار المانجروف في السعودية: قيمتها البيئية وما تشترطه حمايتها في المشاريع الساحلية</title>
+      <link>https://delta-built.com/knowledge/mangroves-saudi-arabia</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/mangroves-saudi-arabia</guid>
+      <pubDate>Thu, 10 Dec 2026 04:30:00 GMT</pubDate>
+      <category>الدراسات البحرية والساحلية</category>
+      <description>أين تنتشر أشجار المانجروف (القرم) في المملكة وكيف تغيرت مساحتها، وكم تخزن من الكربون، وما تشترطه اللائحة التنفيذية للإدارة المستدامة للبيئة الساحلية والبحرية ودليل تقييم الأثر البحري على المشاريع القريبة منها.</description>
+      <enclosure url="https://delta-built.com/media/og/mangrove-ras-tanura-kieschnick-1600.jpg" type="image/jpeg" length="275144" />
+      <media:content url="https://delta-built.com/media/og/mangrove-ras-tanura-kieschnick-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>مؤشر جودة الهواء: ماذا تعني أرقام PM2.5 وPM10 وكيف تقرؤها في السعودية</title>
       <link>https://delta-built.com/knowledge/air-quality-index-pm25-pm10</link>

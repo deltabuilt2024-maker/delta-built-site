@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 04:25:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:26:34 GMT</lastBuildDate>
+    <item>
+      <title>النفايات الخطرة في المنشآت الصناعية: التصنيف والتخزين والنقل وفق الضوابط السعودية</title>
+      <link>https://delta-built.com/knowledge/hazardous-waste-industrial-facilities-saudi-arabia</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/hazardous-waste-industrial-facilities-saudi-arabia</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 GMT</pubDate>
+      <category>إدارة النفايات والاقتصاد الدائري</category>
+      <description>ما النفايات الخطرة في نظام إدارة النفايات، وكيف تصنفها المنشأة الصناعية وتفصلها وتخزنها وتسلمها لناقل مرخص، وفق الضوابط الفنية التي نشرها المركز الوطني لإدارة النفايات في نوفمبر 2026، مع خطوات عملية وأسئلة شائعة.</description>
+      <enclosure url="https://delta-built.com/media/og/jubail-industrial-rawls-1600.jpg" type="image/jpeg" length="100297" />
+      <media:content url="https://delta-built.com/media/og/jubail-industrial-rawls-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>نظام مستدام لتصنيف المباني في السعودية: الفئات والنقاط ومستويات الشهادة</title>
       <link>https://delta-built.com/knowledge/mostadam-green-building-rating-saudi-arabia</link>

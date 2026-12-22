@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 04:26:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:21:50 GMT</lastBuildDate>
+    <item>
+      <title>المياه الجوفية في السعودية: ماذا يقيس تحليل جودة المياه وما الذي تشترطه اللائحة</title>
+      <link>https://delta-built.com/knowledge/groundwater-quality-analysis-saudi-arabia</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/groundwater-quality-analysis-saudi-arabia</guid>
+      <pubDate>Tue, 22 Dec 2026 04:30:00 GMT</pubDate>
+      <category>القياسات والرصد البيئي</category>
+      <description>كيف تتحدد جودة المياه الجوفية بين الطبيعة والنشاط البشري، وما المؤشرات التي يشملها تحليل المياه، وما الذي تشترطه اللائحة التنفيذية لحماية الأوساط المائية من التلوث، ولماذا يبدأ العائد من قياس خط الأساس.</description>
+      <enclosure url="https://delta-built.com/media/og/palm-grove-groundwater-1600.jpg" type="image/jpeg" length="264193" />
+      <media:content url="https://delta-built.com/media/og/palm-grove-groundwater-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>النفايات الخطرة في المنشآت الصناعية: التصنيف والتخزين والنقل وفق الضوابط السعودية</title>
       <link>https://delta-built.com/knowledge/hazardous-waste-industrial-facilities-saudi-arabia</link>

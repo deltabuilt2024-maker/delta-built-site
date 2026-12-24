@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 04:21:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:24:34 GMT</lastBuildDate>
+    <item>
+      <title>الحياد الصفري 2060 في السعودية: كيف تبني الشركات خطة لخفض الانبعاثات</title>
+      <link>https://delta-built.com/knowledge/net-zero-2060-saudi-arabia-companies</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/net-zero-2060-saudi-arabia-companies</guid>
+      <pubDate>Thu, 24 Dec 2026 04:30:00 GMT</pubDate>
+      <category>الاستدامة والمناخ</category>
+      <description>هدف المملكة للحياد الصفري في 2060 التزام وطني، والشركة التي تقيس انبعاثاتها وتضع خطة خفض موثوقة الآن تدير مخاطرها وكلفتها مبكرا. يشرح هذا الدليل المفهوم، والإطار السعودي، وخطوات بناء الهدف كما يحددها بروتوكول غازات الاحتباس الحراري.</description>
+      <enclosure url="https://delta-built.com/media/og/riyadh-king-fahd-road-net-zero-1600.jpg" type="image/jpeg" length="133463" />
+      <media:content url="https://delta-built.com/media/og/riyadh-king-fahd-road-net-zero-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>المياه الجوفية في السعودية: ماذا يقيس تحليل جودة المياه وما الذي تشترطه اللائحة</title>
       <link>https://delta-built.com/knowledge/groundwater-quality-analysis-saudi-arabia</link>

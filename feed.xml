@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 13:14:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:56:35 GMT</lastBuildDate>
+    <item>
+      <title>الإفصاح عن ESG في السعودية: الإرشادات والأدلة من الشركات المدرجة</title>
+      <link>https://delta-built.com/knowledge/esg-disclosure-saudi-arabia</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/esg-disclosure-saudi-arabia</guid>
+      <pubDate>Sun, 27 Dec 2026 04:30:00 GMT</pubDate>
+      <category>الاستدامة والمناخ</category>
+      <description>ما المقصود بالإفصاح عن ESG، وما الإطار الذي تعمل ضمنه الشركات في المملكة، وماذا وجدت أربع دراسات محكمة على شركات مدرجة في تداول عن علاقة الإفصاح بالأداء والقيمة، وكيف تبني شركتك إفصاحا موثوقا.</description>
+      <enclosure url="https://delta-built.com/media/og/esg-disclosure-dashboard-1600.jpg" type="image/jpeg" length="85457" />
+      <media:content url="https://delta-built.com/media/og/esg-disclosure-dashboard-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>الحياد الصفري 2060 في السعودية: كيف تبني الشركات خطة لخفض الانبعاثات</title>
       <link>https://delta-built.com/knowledge/net-zero-2060-saudi-arabia-companies</link>

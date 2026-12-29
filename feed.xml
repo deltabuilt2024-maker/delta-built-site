@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 05:56:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:26:20 GMT</lastBuildDate>
+    <item>
+      <title>خطة الطوارئ للتسرب النفطي في السعودية: ما يطلبه المركز الوطني من المنشآت الساحلية</title>
+      <link>https://delta-built.com/knowledge/oil-spill-contingency-plan-saudi-arabia</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/oil-spill-contingency-plan-saudi-arabia</guid>
+      <pubDate>Tue, 29 Dec 2026 04:30:00 GMT</pubDate>
+      <category>الدراسات البحرية والساحلية</category>
+      <description>دليل عملي للخطة الذاتية لمكافحة تلوث البيئة البحرية بالزيت: من تلزمه، وما تحتويه، ومتى تراجع وتختبر، ومتى يصعد الحادث إلى اللجنة المحلية، وما تعلمه حادثة الناقلة Sabiti وبقايا الزيت في جزيرة أبو علي.</description>
+      <enclosure url="https://delta-built.com/media/og/oil-spill-offshore-platform-1600.jpg" type="image/jpeg" length="131632" />
+      <media:content url="https://delta-built.com/media/og/oil-spill-offshore-platform-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>الإفصاح عن ESG في السعودية: الإرشادات والأدلة من الشركات المدرجة</title>
       <link>https://delta-built.com/knowledge/esg-disclosure-saudi-arabia</link>

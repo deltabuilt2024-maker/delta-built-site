@@ -6,7 +6,17 @@
     <description>أحدث مقالات ومشاريع دلتا بلت للخدمات والاستشارات البيئية</description>
     <language>ar</language>
     <atom:link href="https://delta-built.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 04:26:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:27:44 GMT</lastBuildDate>
+    <item>
+      <title>نمذجة انتشار المحلول الملحي لمحطات تحلية المياه في السعودية: منطقة الخلط وما يطلبه المركز الوطني</title>
+      <link>https://delta-built.com/knowledge/desalination-brine-dispersion-modelling-saudi-arabia</link>
+      <guid isPermaLink="true">https://delta-built.com/knowledge/desalination-brine-dispersion-modelling-saudi-arabia</guid>
+      <pubDate>Thu, 31 Dec 2026 04:30:00 GMT</pubDate>
+      <category>الدراسات البحرية والساحلية</category>
+      <description>دليل عملي لنمذجة انتشار المحلول الملحي من محطات تحلية المياه في السعودية: ما تنص عليه لائحة حماية الأوساط المائية عن منطقة الخلط وسقفها البالغ 100 متر، وما يطلبه دليل المركز الوطني لعام 2025 من بيانات ونماذج وتقارير، وما تكشفه دراسات من ينبع وشمال الخليج.</description>
+      <enclosure url="https://delta-built.com/media/og/coastal-waterfront-channel-1600.jpg" type="image/jpeg" length="158597" />
+      <media:content url="https://delta-built.com/media/og/coastal-waterfront-channel-1600.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>خطة الطوارئ للتسرب النفطي في السعودية: ما يطلبه المركز الوطني من المنشآت الساحلية</title>
       <link>https://delta-built.com/knowledge/oil-spill-contingency-plan-saudi-arabia</link>
